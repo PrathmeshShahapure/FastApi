@@ -10,7 +10,7 @@ class TodoResponse(BaseModel):
     id:int
     title:str
     description:str | None 
-    complete:bool
+    completed:bool
     user_id:int
 
 model_config = {"from_attributes": True}
